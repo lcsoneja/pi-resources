@@ -11,8 +11,8 @@ Private backup of my **Pi coding agent** setup: skills, custom extensions, promp
 | `skills/user/` | Skills from `~/.pi/agent/skills` |
 | `skills/shared/` | Skills from `~/.agents/skills` (larger set: Azure, Tavily, design, science) |
 | `extensions/` | Custom local extensions (`~/.pi/agent/extensions`) |
-| `prompts/` | Prompt templates exposed as slash commands (`/card`, …) |
-| `config/` | `settings.live.json`, `AGENTS.user.md`, `fabric.live.json` — copies for reference, secrets stripped |
+| `prompts/` | Prompt templates exposed as slash commands: `commit`, `debug`, `plan`, `review`, `card` |
+| `config/` | `settings.live.json`, `AGENTS.user.md` (live copies, secrets stripped) + `fabric.example.json` (no live `fabric.json` existed on the source machine) |
 | `packages.txt` | `pi list` output — the npm package sources to reinstall |
 | `scripts/` | `install.sh` (Linux/RPi), `install.ps1` (Windows), `sync-from-machine.ps1` (refresh this repo) |
 | `docs/` | `RASPBERRY_PI.md` — arm64 caveats and a minimal profile |
@@ -21,7 +21,7 @@ Private backup of my **Pi coding agent** setup: skills, custom extensions, promp
 
 ```bash
 # 1. Pi itself
-curl -fsSL https://pi.dev/install.sh | bash   # or: npm i -g @earendil-works/pi-coding-agent
+npm install -g --ignore-scripts @earendil-works/pi-coding-agent   # requires Node.js 22.19+
 pi --version
 
 # 2. This repo

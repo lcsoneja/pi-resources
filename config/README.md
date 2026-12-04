@@ -4,7 +4,7 @@
 | --- | --- | --- |
 | `settings.live.json` | `~/.pi/agent/settings.json` | No — package list, permissions, theme, thinking defaults |
 | `AGENTS.user.md` | `~/.pi/agent/AGENTS.md` | No — user-level instructions |
-| `fabric.live.json` | `~/.pi/agent/fabric.json` | No — engine/executor settings |
+| `fabric.example.json` | template only — no live `~/.pi/agent/fabric.json` existed | No — engine/executor settings |
 
 **Never added:** `auth.json`, `models.json`, `models-store.json`, `trust.json`, `vision.json`, `web-search.json`, `.jsonl` logs.
 
