@@ -1,0 +1,7 @@
+{
+  "asyncByDefault": false,
+  "asyncWidget": true,
+  "fleetView": true,
+  "globalConcurrencyLimit": 8,
+  "maxActiveAsyncRunsPerSession": 10
+}

@@ -1,0 +1,19 @@
+# never commit credentials or machine state
+auth.json
+models.json
+models-store.json
+trust.json
+vision.json
+web-search.json
+*.log
+*.jsonl
+*.bak
+*.bak-*
+*.backup*
+.DS_Store
+node_modules/
+.work/
+report-*.md
+
+# large third-party payloads you can reinstall
+extensions/**/vendor/

@@ -1,0 +1,165 @@
+% macros.tex
+% Shared macro file for science course handouts.
+% Include this in both main-student.tex and main-teacher.tex.
+
+% =========================
+% Version Control
+% =========================
+
+\newif\ifteacher
+
+% main-student.tex should use: \teacherfalse
+% main-teacher.tex should use: \teachertrue
+
+% =========================
+% Packages
+% =========================
+
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{amsmath, amssymb, amsfonts}
+\usepackage{mathtools}
+\usepackage{siunitx}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{multicol}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{ifthen}
+
+% All scientific images are generated with Python (matplotlib)
+% and included via \includegraphics from the figures/ directory.
+% No LaTeX-native drawing packages (TikZ, pgfplots, circuitikz, chemfig) are needed.
+
+% =========================
+% Page Setup
+% =========================
+
+\geometry{
+  a4paper,
+  left=2.2cm,
+  right=2.2cm,
+  top=2.2cm,
+  bottom=2.2cm
+}
+
+\onehalfspacing
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+
+% =========================
+% Colours
+% =========================
+
+\definecolor{mainblue}{HTML}{1F4E79}
+\definecolor{lightblue}{HTML}{EAF3F8}
+\definecolor{lightgreen}{HTML}{EAF7EA}
+\definecolor{lightyellow}{HTML}{FFF8DC}
+\definecolor{lightred}{HTML}{FDEDEC}
+\definecolor{lightgray}{HTML}{F5F5F5}
+
+% =========================
+% Box Styles
+% =========================
+
+\tcbset{
+  sharp corners,
+  boxrule=0.6pt,
+  left=6pt,
+  right=6pt,
+  top=6pt,
+  bottom=6pt
+}
+
+\newtcolorbox{objectivesbox}[1]{
+  colback=lightblue,
+  colframe=mainblue,
+  title=\textbf{#1}
+}
+
+\newtcolorbox{keybox}[1]{
+  colback=lightyellow,
+  colframe=orange,
+  title=\textbf{#1}
+}
+
+\newtcolorbox{examplebox}[1]{
+  colback=lightgreen,
+  colframe=green!50!black,
+  title=\textbf{#1}
+}
+
+\newtcolorbox{practicebox}[1]{
+  colback=white,
+  colframe=mainblue,
+  title=\textbf{#1}
+}
+
+\newtcolorbox{solutionbox}[1]{
+  colback=lightgray,
+  colframe=black!60,
+  title=\textbf{#1}
+}
+
+\newtcolorbox{tipbox}[1]{
+  colback=lightblue,
+  colframe=blue!70!black,
+  title=\textbf{#1}
+}
+
+\newtcolorbox{mistakebox}[1]{
+  colback=lightred,
+  colframe=red!70!black,
+  title=\textbf{#1}
+}
+
+\newtcolorbox{homeworkbox}[1]{
+  colback=white,
+  colframe=purple!70!black,
+  title=\textbf{#1}
+}
+
+% =========================
+% Environments
+% =========================
+
+\newenvironment{learningobjectives}
+{\begin{objectivesbox}{Learning Objectives}\begin{itemize}[leftmargin=*]}
+{\end{itemize}\end{objectivesbox}}
+
+\newenvironment{workedexample}[1]
+{\begin{examplebox}{Worked Example: #1}}
+{\end{examplebox}}
+
+\newenvironment{practice}[1]
+{\begin{practicebox}{In-class Practice: #1}}
+{\end{practicebox}}
+
+\newenvironment{teachersolution}
+{\ifteacher\begin{solutionbox}{Teacher Solution}}
+{\end{solutionbox}\fi}
+
+\newenvironment{homework}[1]
+{\begin{homeworkbox}{Homework: #1}}
+{\end{homeworkbox}}
+
+\newcommand{\teachernote}[1]{
+  \ifteacher
+  \begin{tipbox}{Teacher Note}
+  #1
+  \end{tipbox}
+  \fi
+}
+
+\newcommand{\studentspace}[1]{
+  \ifteacher
+  \else
+  \vspace{#1}
+  \fi
+}

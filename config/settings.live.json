@@ -1,0 +1,338 @@
+{
+  "defaultModel": "openai/gpt-6-luna",
+  "defaultProvider": "openrouter",
+  "enableSkillCommands": false,
+  "enabledModels": [
+    "github-copilot/**",
+    "aiand/**",
+    "openrouter/**",
+    "ollama/rafw007/qwen35-claude-coder:9b",
+    "ollama/qwen2.5-coder:7b-instruct-q4_K_M"
+  ],
+  "extensions": [
+    "-builtin:mcp"
+  ],
+  "lastChangelogVersion": "1.8.0",
+  "modelScope": {
+    "allow": [
+      "openrouter/openai/gpt-6-luna",
+      "openrouter/z-ai/glm-5.3-flash",
+      "openrouter/qwen/qwen3.8-27b",
+      "openrouter/google/gemini-3.8-flash",
+      "ollama/rafw007/qwen35-claude-coder:9b",
+      "ollama/qwen2.5-coder:7b-instruct-q4_K_M",
+      "github-copilot/gpt-6.1-sol",
+      "github-copilot/gpt-6-sol",
+      "github-copilot/gpt-6-luna",
+      "github-copilot/claude-opus-5.5",
+      "github-copilot/claude-sonnet-5.5",
+      "github-copilot/gemini-4-argon",
+      "github-copilot/grok-4.7"
+    ],
+    "enforce": true,
+    "strict": true
+  },
+  "modelThinkingLevels": {
+    "openrouter/openai/gpt-6-luna": "high"
+  },
+  "packages": [
+    "npm:pi-web-access",
+    "npm:pi-lens",
+    "npm:pi-mcp-adapter",
+    "npm:pi-memory",
+    "npm:pi-goal-x",
+    "npm:pi-powerline-footer",
+    "npm:pi-subagents",
+    "npm:@gotgenes/pi-permission-system",
+    "npm:pi-simplify",
+    "npm:pi-fabric",
+    "npm:pi-voicekit",
+    {
+      "extensions": [],
+      "source": "npm:@ollama/pi-web-search"
+    },
+    "npm:@earendil-works/pi-voice",
+    "npm:pi-animations",
+    "npm:pi-t-plan",
+    "npm:@getpipher/vision",
+    "npm:@onkernel/browser-loop",
+    "npm:pi-sleep-agent",
+    "npm:@injaneity/pi-computer-use",
+    "npm:pi-browser-harness",
+    "npm:pi-context-view",
+    "npm:@amaster.ai/pi-image-gen",
+    "npm:@dietrichgebert/ponytail"
+  ],
+  "powerline": {
+    "placement": "above",
+    "preset": "default",
+    "cost": {
+      "subscriptionDisplay": "both"
+    }
+  },
+  "subagents": {
+    "agentOverrides": {
+      "claude-code": {
+        "disabled": true
+      },
+      "claude-code-writer": {
+        "disabled": true
+      },
+      "codex-exec": {
+        "disabled": true
+      },
+      "codex-exec-writer": {
+        "disabled": true
+      },
+      "cursor-agent": {
+        "disabled": true
+      },
+      "cursor-agent-writer": {
+        "disabled": true
+      },
+      "delegate": {
+        "defaultContext": "fresh",
+        "inheritGlobalContext": true,
+        "inheritProjectContext": true,
+        "inheritSkills": true,
+        "model": "openrouter/openai/gpt-6-luna",
+        "tools": "inherit"
+      },
+      "documentator": {
+        "defaultContext": "fresh",
+        "inheritGlobalContext": true,
+        "inheritProjectContext": true,
+        "inheritSkills": true,
+        "model": "openrouter/openai/gpt-6-luna",
+        "tools": "inherit"
+      },
+      "evidence-auditor": {
+        "defaultContext": "fresh",
+        "inheritGlobalContext": true,
+        "inheritProjectContext": true,
+        "inheritSkills": true,
+        "model": "openrouter/openai/gpt-6-luna",
+        "tools": "inherit"
+      },
+      "flash-recycler": {
+        "advertise": true,
+        "defaultContext": "fresh",
+        "inheritGlobalContext": true,
+        "inheritProjectContext": true,
+        "inheritSkills": false,
+        "model": "openrouter/deepseek/deepseek-v4-flash",
+        "tools": [
+          "read",
+          "grep",
+          "find",
+          "ls"
+        ]
+      },
+      "oracle": {
+        "defaultContext": "fresh",
+        "inheritGlobalContext": true,
+        "inheritProjectContext": true,
+        "inheritSkills": true,
+        "model": "openrouter/openai/gpt-6-luna",
+        "tools": "inherit"
+      },
+      "researcher": {
+        "defaultContext": "fresh",
+        "inheritGlobalContext": true,
+        "inheritProjectContext": true,
+        "inheritSkills": true,
+        "model": "openrouter/openai/gpt-6-luna",
+        "tools": "inherit"
+      },
+      "reviewer": {
+        "defaultContext": "fresh",
+        "inheritGlobalContext": true,
+        "inheritProjectContext": true,
+        "inheritSkills": true,
+        "model": "openrouter/openai/gpt-6-luna",
+        "tools": "inherit"
+      },
+      "scout": {
+        "defaultContext": "fresh",
+        "inheritGlobalContext": true,
+        "inheritProjectContext": true,
+        "inheritSkills": false,
+        "model": "openrouter/openai/gpt-6-luna",
+        "tools": [
+          "read",
+          "grep",
+          "find",
+          "ls"
+        ]
+      },
+      "worker": {
+        "model": "openrouter/openai/gpt-6-luna"
+      }
+    },
+    "defaultModel": "openrouter/openai/gpt-6-luna",
+    "defaultSubagentOnlyExtensions": [
+      "~/.pi/agent/npm/node_modules/pi-subagents/index.js",
+      "~/.pi/agent/npm/node_modules/pi-web-access/dist",
+      "~/.pi/agent/global-subagent-capacity-child.ts"
+    ],
+    "maxActiveAsyncRunsPerSession": 10,
+    "modelScope": {
+      "agents": {
+        "arch-lead": {
+          "allow": [
+            "openrouter/openai/gpt-6-luna"
+          ]
+        },
+        "build-lead": {
+          "allow": [
+            "openrouter/openai/gpt-6-luna"
+          ]
+        },
+        "delegate": {
+          "allow": [
+            "openrouter/openai/gpt-6-luna"
+          ]
+        },
+        "designer": {
+          "allow": [
+            "openrouter/openai/gpt-6-luna"
+          ]
+        },
+        "documentator": {
+          "allow": [
+            "openrouter/openai/gpt-6-luna"
+          ]
+        },
+        "evidence-auditor": {
+          "allow": [
+            "openrouter/openai/gpt-6-luna"
+          ]
+        },
+        "flash-recycler": {
+          "allow": [
+            "openrouter/deepseek/deepseek-v4-flash"
+          ]
+        },
+        "integrator": {
+          "allow": [
+            "openrouter/openai/gpt-6-luna"
+          ]
+        },
+        "oracle": {
+          "allow": [
+            "openrouter/openai/gpt-6-luna"
+          ]
+        },
+        "product-lead": {
+          "allow": [
+            "openrouter/openai/gpt-6-luna"
+          ]
+        },
+        "release": {
+          "allow": [
+            "openrouter/openai/gpt-6-luna"
+          ]
+        },
+        "researcher": {
+          "allow": [
+            "openrouter/openai/gpt-6-luna"
+          ]
+        },
+        "reviewer": {
+          "allow": [
+            "openrouter/openai/gpt-6-luna"
+          ]
+        },
+        "scout": {
+          "allow": [
+            "openrouter/openai/gpt-6-luna"
+          ]
+        },
+        "security": {
+          "allow": [
+            "openrouter/openai/gpt-6-luna"
+          ]
+        },
+        "test-author": {
+          "allow": [
+            "openrouter/openai/gpt-6-luna"
+          ]
+        },
+        "verifier": {
+          "allow": [
+            "openrouter/openai/gpt-6-luna"
+          ]
+        },
+        "verify-lead": {
+          "allow": [
+            "openrouter/openai/gpt-6-luna"
+          ]
+        },
+        "worker": {
+          "allow": [
+            "openrouter/openai/gpt-6-luna"
+          ]
+        }
+      },
+      "allow": [
+        "openrouter/openai/gpt-6-luna",
+        "openrouter/deepseek/deepseek-v4-flash"
+      ],
+      "enforce": true,
+      "strict": true
+    }
+  },
+  "theme": "dark",
+  "voice": {
+    "version": 6,
+    "enabled": false,
+    "language": "en",
+    "scope": "global",
+    "punctuationEnabled": true,
+    "fillerRemovalEnabled": true,
+    "numeralNormalizationEnabled": true,
+    "punctuationNoticeShown": true,
+    "localModel": "parakeet-v3",
+    "toggleShortcut": "ctrl+shift+v",
+    "maxRecordingSeconds": 120,
+    "previewEnabled": true,
+    "localPreviewModel": "streaming-paraformer-bilingual-zh-en",
+    "ttsEnabled": false,
+    "ttsLocalModel": "kokoro-multi-lang-v1_0",
+    "ttsLocalVoiceId": 0,
+    "ttsSpeed": 1,
+    "ttsAutoSpeak": true,
+    "holdThresholdMs": 700,
+    "ttsOnboardingShown": true,
+    "onboarding": {
+      "completed": true,
+      "schemaVersion": 6,
+      "completedAt": "2026-11-21T16:09:44.631Z",
+      "source": "migration"
+    }
+  },
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.5.3",
+    "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1",
+    "{\"source\":\"npm:pi-memory\",\"scope\":\"user\"}": "0.4.2",
+    "{\"source\":\"npm:pi-powerline-footer\",\"scope\":\"user\"}": "0.22.0",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
+    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "46.1.0",
+    "{\"source\":\"npm:@onkernel/browser-loop\",\"scope\":\"user\"}": "0.12.1",
+    "{\"source\":\"npm:pi-browser-harness\",\"scope\":\"user\"}": "0.19.2",
+    "{\"source\":\"npm:pi-context-view\",\"scope\":\"user\"}": "0.9.0"
+  },
+  "compaction": {
+    "enabled": true
+  },
+  "retry": {
+    "enabled": true
+  },
+  "treeFilterMode": "default",
+  "collapseChangelog": false,
+  "editorPaddingX": 0,
+  "terminal": {
+    "showTerminalProgress": true
+  }
+}
